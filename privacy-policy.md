@@ -1,6 +1,6 @@
 # LocalSplit Privacy Policy
 
-**Last updated:** 23/10/206
+**Last updated:** 23/10/2026
 
 > Before publishing: fill in the three placeholders above, host this page at a public web
 > address (for example GitHub Pages), and paste that address into Play Console. If you add ads
