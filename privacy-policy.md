@@ -85,4 +85,8 @@ LocalSplit is not made for children under 13 and does not knowingly collect thei
 If this policy changes, we will update the date above and, for big changes, tell you in the
 app.
 
+## Contact
+
+Questions about privacy: localsplit.contact@gmail.com
+
 
